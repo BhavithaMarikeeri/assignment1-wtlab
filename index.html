@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio, resume and bio-data of Marikeeri Bhavitha, Computer Science student and backend / full stack developer.">
+<title>Home | Marikeeri Bhavitha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav no-print">
+  <a class="logo" href="index.html">MB<span>.</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
+  <nav id="menu">
+    <a href="index.html">Home</a><a href="resume.html">Resume</a><a href="biodata.html">Bio-data</a>
+    <a href="projects.html">Projects</a><a href="contact.html">Contact</a>
+    <button id="theme" aria-label="Toggle dark mode">&#9680;</button>
+  </nav>
+</header>
+<main>
+<section class="hero wrap">
+  <div>
+    <p class="hello">Hi, I'm</p>
+    <h1>Marikeeri<br>Bhavitha</h1>
+    <p class="role">I build <span id="typed" aria-live="off"></span><span class="caret">|</span></p>
+    <p class="lead">Third-year Computer Science student at Bangalore Institute of Technology. I design REST APIs, SQL-backed services and AI-driven apps, and I like shipping them to the web.</p>
+    <p class="cta"><a class="btn" href="projects.html">See my projects</a> <a class="btn ghost" href="assets/Bhavitha_Marikeeri_Resume.pdf" download>Download resume</a></p>
+  </div>
+  <img class="avatar" src="assets/photo.jpg" alt="Marikeeri Bhavitha">
+</section>
+
+<section class="wrap stats" id="stats">
+  <div><b data-count="9.25" data-dec="2">0</b><span>CGPA out of 10</span></div>
+  <div><b data-count="4">0</b><span>Projects built</span></div>
+  <div><b data-count="6" data-plus="1">0</b><span>Hackathons</span></div>
+  <div><b>3rd</b><span>NMIT Designathon 2025</span></div>
+</section>
+
+<section class="wrap">
+  <h2>Explore this site</h2>
+  <div class="grid3">
+    <a class="card link" href="resume.html"><h3>Resume</h3><p>Education, skills, internship and achievements in one page. Print-ready.</p></a>
+    <a class="card link" href="biodata.html"><h3>Bio-data</h3><p>Personal and academic details in the classic bio-data format.</p></a>
+    <a class="card link" href="projects.html"><h3>Projects</h3><p>Text-to-SQL with a local LLM, an animation platform and more.</p></a>
+  </div>
+</section>
+</main>
+<footer class="foot no-print">
+  <p>&copy; 2026 Marikeeri Bhavitha &middot; Bangalore, India</p>
+  <p><a href="https://github.com/BhavithaMarikeeri">GitHub</a> &middot; <a href="https://linkedin.com/in/bhavitha-marikeeri">LinkedIn</a> &middot; <a href="mailto:bmarikeeri@gmail.com">Email</a></p>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

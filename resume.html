@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio, resume and bio-data of Marikeeri Bhavitha, Computer Science student and backend / full stack developer.">
+<title>Resume | Marikeeri Bhavitha</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav no-print">
+  <a class="logo" href="index.html">MB<span>.</span></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
+  <nav id="menu">
+    <a href="index.html">Home</a><a href="resume.html">Resume</a><a href="biodata.html">Bio-data</a>
+    <a href="projects.html">Projects</a><a href="contact.html">Contact</a>
+    <button id="theme" aria-label="Toggle dark mode">&#9680;</button>
+  </nav>
+</header>
+<main class="wrap">
+  <div class="pagehead">
+    <div><h1>Resume</h1><p class="muted">Marikeeri Bhavitha &middot; +91-6301663729 &middot; bmarikeeri@gmail.com &middot; Bangalore, India</p></div>
+    <p class="no-print"><button class="btn" id="print">Print</button> <a class="btn ghost" href="assets/Bhavitha_Marikeeri_Resume.pdf" download>Download PDF</a></p>
+  </div>
+
+  <section class="block"><h2>Summary</h2>
+    <p>Third-year Computer Science student (CGPA 9.25) with prior internship experience building and deploying backend and full stack applications using Python, TypeScript, Node.js and Java. Developed REST APIs, SQL-backed services and an LLM-powered text-to-SQL tool. Seeking a software development internship in backend, full stack or AI-driven applications.</p></section>
+
+  <section class="block"><h2>Education</h2>
+    <article class="entry"><div class="when">Aug 2024 &ndash; May 2028</div>
+      <div><h3>Bangalore Institute of Technology</h3><p>Bachelor of Engineering in Computer Science and Engineering</p><p class="muted">CGPA: 9.25 / 10</p></div></article></section>
+
+  <section class="block"><h2>Technical skills</h2>
+    <dl class="skills">
+      <dt>Languages</dt><dd><span class="tag">Java</span><span class="tag">Python</span><span class="tag">C++</span><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">SQL</span><span class="tag">C</span></dd>
+      <dt>Backend</dt><dd><span class="tag">FastAPI</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">REST APIs</span><span class="tag">JWT Authentication</span></dd>
+      <dt>Databases</dt><dd><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">SQLite</span><span class="tag">Firebase Firestore</span></dd>
+      <dt>Frontend</dt><dd><span class="tag">React</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Streamlit</span></dd>
+      <dt>Tools</dt><dd><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">Postman</span><span class="tag">Docker</span><span class="tag">Vercel</span><span class="tag">Ollama</span></dd>
+      <dt>Core CS</dt><dd><span class="tag">Data Structures &amp; Algorithms</span><span class="tag">OOP</span><span class="tag">DBMS</span><span class="tag">Operating Systems</span></dd>
+    </dl></section>
+
+  <section class="block"><h2>Experience</h2>
+    <article class="entry"><div class="when">May 2026 &ndash; Jul 2026</div>
+      <div><h3>Technical Intern, The Evidenceo</h3><p class="muted">Software Development and IT Operations &middot; Remote</p>
+      <ul>
+        <li>Independently developed and deployed the Thread Community App using TypeScript and Firebase Firestore, hosted on Vercel.</li>
+        <li>Implemented application functionality and user interaction flows while integrating API-based features.</li>
+        <li>Debugged application issues and tested functionality before deployment.</li>
+        <li>Supported development and testing of modular backend components for an interactive learning platform.</li>
+        <li>Wrote technical handover documentation covering architecture, infrastructure, database collections, APIs and workflow.</li>
+      </ul></div></article>
+    <article class="entry"><div class="when">Oct 2025</div>
+      <div><h3>Open Source Contributor, Hacktoberfest</h3><p class="muted">Remote</p>
+      <ul><li>Contributed to open-source repositories through GitHub issue resolution and pull requests.</li>
+          <li>Practiced collaborative development, code review, version control and repository workflows.</li></ul></div></article>
+  </section>
+
+  <section class="block"><h2>Projects</h2>
+    <article class="entry"><div class="when">Python</div><div><h3>QueryMind AI, Text-to-SQL</h3><p>Converts English questions into SQL with a local Qwen 2.5 3B model (Ollama), validated by SQLGlot and run on a read-only SQLite connection.</p></div></article>
+    <article class="entry"><div class="when">Full stack</div><div><h3>EduVision, Text-to-Animation Platform</h3><p>React + Node.js platform with a Redis/BullMQ export pipeline, PostgreSQL storage and JWT authentication.</p></div></article>
+    <article class="entry"><div class="when">Java</div><div><h3>Task Manager REST API</h3><p>CRUD REST API with MySQL, exception handling and Postman-tested endpoints. <a href="projects.html">More on the projects page</a>.</p></div></article>
+  </section>
+
+  <section class="block"><h2>Achievements</h2>
+    <ul><li>3rd place in NMIT Designathon 2025 as a member of Team TECHNOVIK.</li>
+        <li>Top 16 teams at Yugantar Hackathon 2025.</li>
+        <li>Participated in 6+ hackathons and technical competitions.</li></ul></section>
+</main>
+<footer class="foot no-print">
+  <p>&copy; 2026 Marikeeri Bhavitha &middot; Bangalore, India</p>
+  <p><a href="https://github.com/BhavithaMarikeeri">GitHub</a> &middot; <a href="https://linkedin.com/in/bhavitha-marikeeri">LinkedIn</a> &middot; <a href="mailto:bmarikeeri@gmail.com">Email</a></p>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
